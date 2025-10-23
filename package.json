@@ -1,0 +1,31 @@
+{
+  "name": "custom-user-manage",
+  "version": "1.0.0",
+  "description": "Custom user management system using Clean Architecture",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "tsx main.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eme1980/custom-user-manage.git"
+  },
+  "author": "Miguel Perez",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bugs": {
+    "url": "https://github.com/eme1980/custom-user-manage/issues"
+  },
+  "homepage": "https://github.com/eme1980/custom-user-manage#readme",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.1"
+  }
+}
